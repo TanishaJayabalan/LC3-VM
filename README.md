@@ -6,7 +6,7 @@ The above link is a great resource for learning about the LC-3 architecture and 
 
 The 2048.obj file in this directory can be run along with the VM, to test it out.
 
-To run the VM, use the following command:
+To run the VM, use the following commands:
 
 `$ gcc lc3.c -o lc3`
 
